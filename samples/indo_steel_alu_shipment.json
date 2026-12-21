@@ -1,0 +1,24 @@
+﻿{
+  "exporter": "PT Krakatau Indo Metal Exporters",
+  "reporting_period": "2026-Q4",
+  "shipments": [
+    {
+      "cn_code": "7208",
+      "net_mass_tonnes": 450.0,
+      "direct_emissions_tco2_per_t": 1.62,
+      "indirect_emissions_tco2_per_t": 0.31,
+      "electricity_emission_factor_tco2_mwh": 0.81,
+      "installation_id": "ID-MILL-094",
+      "verifier_accreditation_id": ""
+    },
+    {
+      "cn_code": "7604",
+      "net_mass_tonnes": 120.0,
+      "direct_emissions_tco2_per_t": 4.90,
+      "indirect_emissions_tco2_per_t": 1.85,
+      "electricity_emission_factor_tco2_mwh": 0.78,
+      "installation_id": "",
+      "verifier_accreditation_id": ""
+    }
+  ]
+}
